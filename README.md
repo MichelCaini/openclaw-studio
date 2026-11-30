@@ -175,3 +175,11 @@ If startup fails with `better_sqlite3.node` / `NODE_MODULE_VERSION` mismatch:
 ## Architecture
 
 See `ARCHITECTURE.md` for details on modules and data flow.
+
+
+## Deployment
+This software is designed for local self-hosting.
+No official managed cloud service is offered.
+You are responsible for your own infrastructure security.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
